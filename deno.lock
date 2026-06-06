@@ -1,0 +1,8 @@
+{
+  "version": "5",
+  "workspace": {
+    "dependencies": [
+      "jsr:@arctics/flex-db-react@^2.6.2"
+    ]
+  }
+}
