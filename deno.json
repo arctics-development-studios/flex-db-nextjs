@@ -1,7 +1,7 @@
 {
   "name": "@arctics/flex-db-nextjs",
-  "version": "2.6.1",
-  "description": "Next.js integration for @arctics/flex-db-sdk — environment-variable auto-config, unstable_cache tag helpers, tagged revalidation, and request-header token extraction for the App Router.",
+  "version": "2.6.2",
+  "description": "High-performance Next.js integration for Flex-DB. Zero-config environment setup, automatic cache tagging, and App Router-native token extraction with full TypeScript safety.",
   "license": "Apache-2.0",
   "imports": {
     "@arctics/flex-db-react": "jsr:@arctics/flex-db-react@^2.6.2"
@@ -17,6 +17,7 @@
       "src/**/*.test.ts"
     ]
   },
+  "runtimes": ["deno", "node", "bun"],
   "exports": "./mod.ts",
   "compilerOptions": {
     "lib": ["esnext", "dom"],
