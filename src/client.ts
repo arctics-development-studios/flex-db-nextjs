@@ -109,17 +109,14 @@ export interface FlexDBNextClientOptions
 export function createFlexDBClient(
   options: FlexDBNextClientOptions = {},
 ): FlexDBClient {
+  // deno-lint-ignore no-explicit-any
+  const _process = (globalThis as any).process;
+
   const apiKey =
-    options.apiKey ??
-    (typeof process !== "undefined"
-      ? process.env.FLEXDB_API_KEY
-      : undefined);
+    options.apiKey ?? _process?.env?.FLEXDB_API_KEY;
 
   const baseUrl =
-    options.baseUrl ??
-    (typeof process !== "undefined"
-      ? process.env.FLEXDB_URL
-      : undefined);
+    options.baseUrl ?? _process?.env?.FLEXDB_URL;
 
   if (!apiKey) {
     throw new Error(

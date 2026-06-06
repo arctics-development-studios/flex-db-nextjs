@@ -1,6 +1,6 @@
 {
   "name": "@arctics/flex-db-nextjs",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "description": "Next.js integration for @arctics/flex-db-sdk — environment-variable auto-config, unstable_cache tag helpers, tagged revalidation, and request-header token extraction for the App Router.",
   "license": "Apache-2.0",
   "imports": {
